@@ -12,33 +12,33 @@
   </defs>
   <rect class="bg" x="0.5" y="0.5" width="419" height="229" rx="6"/>
   <text x="25" y="38" class="ttl">Most Used Languages</text>
-  <rect x="25.0" y="55" width="90.7" height="8" fill="#7355dd" mask="url(#bm)"/>
-  <rect x="115.7" y="55" width="89.0" height="8" fill="#f1e05a" mask="url(#bm)"/>
-  <rect x="204.7" y="55" width="62.3" height="8" fill="#4A76B8" mask="url(#bm)"/>
-  <rect x="267.1" y="55" width="61.2" height="8" fill="#e34c26" mask="url(#bm)"/>
-  <rect x="328.2" y="55" width="18.6" height="8" fill="#62A8D6" mask="url(#bm)"/>
-  <rect x="346.9" y="55" width="17.4" height="8" fill="#3572A5" mask="url(#bm)"/>
-  <rect x="364.3" y="55" width="15.4" height="8" fill="#A97BFF" mask="url(#bm)"/>
-  <rect x="379.7" y="55" width="15.3" height="8" fill="#3178c6" mask="url(#bm)"/>
+  <rect x="25.0" y="55" width="92.3" height="8" fill="#f1e05a" mask="url(#bm)"/>
+  <rect x="117.3" y="55" width="89.6" height="8" fill="#7355dd" mask="url(#bm)"/>
+  <rect x="206.9" y="55" width="61.6" height="8" fill="#4A76B8" mask="url(#bm)"/>
+  <rect x="268.4" y="55" width="60.6" height="8" fill="#e34c26" mask="url(#bm)"/>
+  <rect x="329.1" y="55" width="18.4" height="8" fill="#62A8D6" mask="url(#bm)"/>
+  <rect x="347.5" y="55" width="17.2" height="8" fill="#3572A5" mask="url(#bm)"/>
+  <rect x="364.7" y="55" width="15.3" height="8" fill="#A97BFF" mask="url(#bm)"/>
+  <rect x="379.9" y="55" width="15.1" height="8" fill="#3178c6" mask="url(#bm)"/>
   <g transform="translate(25, 87)">
-    <circle cx="5" cy="5" r="5" fill="#7355dd"/>
-    <text x="16" y="9" class="ln">C#</text>
-    <text x="39" y="9" class="lp">24.5%</text>
-  </g>
-  <g transform="translate(210, 87)">
     <circle cx="5" cy="5" r="5" fill="#f1e05a"/>
     <text x="16" y="9" class="ln">JavaScript</text>
-    <text x="99" y="9" class="lp">24.1%</text>
+    <text x="99" y="9" class="lp">24.9%</text>
+  </g>
+  <g transform="translate(210, 87)">
+    <circle cx="5" cy="5" r="5" fill="#7355dd"/>
+    <text x="16" y="9" class="ln">C#</text>
+    <text x="39" y="9" class="lp">24.2%</text>
   </g>
   <g transform="translate(25, 119)">
     <circle cx="5" cy="5" r="5" fill="#4A76B8"/>
     <text x="16" y="9" class="ln">MQL5</text>
-    <text x="54" y="9" class="lp">16.8%</text>
+    <text x="54" y="9" class="lp">16.6%</text>
   </g>
   <g transform="translate(210, 119)">
     <circle cx="5" cy="5" r="5" fill="#e34c26"/>
     <text x="16" y="9" class="ln">HTML</text>
-    <text x="54" y="9" class="lp">16.5%</text>
+    <text x="54" y="9" class="lp">16.4%</text>
   </g>
   <g transform="translate(25, 151)">
     <circle cx="5" cy="5" r="5" fill="#62A8D6"/>
@@ -48,12 +48,12 @@
   <g transform="translate(210, 151)">
     <circle cx="5" cy="5" r="5" fill="#3572A5"/>
     <text x="16" y="9" class="ln">Python</text>
-    <text x="69" y="9" class="lp">4.7%</text>
+    <text x="69" y="9" class="lp">4.6%</text>
   </g>
   <g transform="translate(25, 183)">
     <circle cx="5" cy="5" r="5" fill="#A97BFF"/>
     <text x="16" y="9" class="ln">Kotlin</text>
-    <text x="69" y="9" class="lp">4.2%</text>
+    <text x="69" y="9" class="lp">4.1%</text>
   </g>
   <g transform="translate(210, 183)">
     <circle cx="5" cy="5" r="5" fill="#3178c6"/>
